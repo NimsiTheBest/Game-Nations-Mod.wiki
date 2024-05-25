@@ -1,0 +1,2 @@
+Welcome to the Game Nations Mod wiki!
+This is the documentation for the Game Nations Mod for Unciv. It adds nations from other games into Unciv. Sans Fire Emblem. I fucking hate Fire Emblem. If I wanted a turn-based strategy game, I would play Advance Wars. Nothing personal. That's just how I roll.
